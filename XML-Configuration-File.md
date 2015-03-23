@@ -1,5 +1,3 @@
-# How To: XML Configuration File
-
 (under construction)
 
 ARGoS accepts a user defined XML file as input in order to set up variables for an experiment.
