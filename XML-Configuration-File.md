@@ -12,6 +12,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
         2. [\<sensors>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-sensors)
         3. \<params>
             1. [\<CPFA>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-params-cpfa)
+3. [\<loop_functions>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions)
 
 ### \<framework> \<experiment>
 
@@ -102,22 +103,3 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | label | Arbitrary string label that the ARGoS simulator uses as an ID for this loop functions object. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
-
-
-
-
-  <loop_functions library="build/loop_functions/libiAnt_loop_functions.so"
-                  label="iAnt_loop_functions">
-    <simulation_settings     variableSeed="1"
-                             outputData="1"
-                             nestPosition="0.0, 0.0"
-                             nestRadius="0.5"
-                             foodRadius="0.05"
-                             foodItemCount="0"
-                             foodDistribution="2"/>
-    <random_distribution_0/> <!-- no settings for this distribution -->
-    <cluster_distribution_1  numberOfClusters="0"
-                             clusterWidthX="0"
-                             clusterLengthY="0"/>
-    <powerLaw_distribution_2 powerRank="4"/>
-  </loop_functions>
