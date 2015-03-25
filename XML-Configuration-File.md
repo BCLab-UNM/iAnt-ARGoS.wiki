@@ -23,7 +23,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | ticks_per_second  | frames per second in the graphical user interface               |
 | random_seed       | seed for random number generator (used for food placement, etc) |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#key-features-organized-by-xml-tags)
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#features-organized-by-xml-tags)
 
 ### \<controllers> \<iAnt_controller>
 
@@ -38,7 +38,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | id | Arbitrary string ID used by ARGoS to identify this controller object. |
 | library | Relative to where ARGoS is run via the command line, this is the location in the file system of the shared object file (or dynamic library on Mac) with compiled iAnt_controller class code. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#key-features-organized-by-xml-tags)
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#features-organized-by-xml-tags)
 
 ### \<controllers> \<iAnt_controller> \<params> \<CPFA>
 
@@ -77,7 +77,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | maxRobotSpeed               | robot speed used in simulation; the robot will either be stopped or turning/moving at this speed only |
 | uninformedSearchCorrelation | maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#key-features-organized-by-xml-tags)
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#features-organized-by-xml-tags)
 
 ### \<loop_functions>
 
@@ -91,8 +91,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | library | Relative to where ARGoS is run via the command line, this is the location in the file system of the shared object file (or dynamic library on Mac) with compiled iAnt_loop_functions class code. |
 | label | Arbitrary string label that the ARGoS simulator uses as an ID for this loop functions object. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#key-features-organized-by-xml-tags)
-
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#features-organized-by-xml-tags)
 
 
 
