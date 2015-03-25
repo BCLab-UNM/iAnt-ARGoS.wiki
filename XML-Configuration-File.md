@@ -20,6 +20,8 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | ticks_per_second  | frames per second in the graphical user interface               |
 | random_seed       | seed for random number generator (used for food placement, etc) |
 
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#key-features-organized-by-xml-tags)
+
 ### \<controllers> \<iAnt_controller> \<params> \<CPFA>
 
     <!-- CONTROLLERS -->
@@ -57,3 +59,5 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | angleTolerance          | angle used for collision detection calculations; input in XML is in degrees which is translated into radians for use within the sim |
 | maxRobotSpeed               | robot speed used in simulation; the robot will either be stopped or turning/moving at this speed only |
 | uninformedSearchCorrelation | maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#key-features-organized-by-xml-tags)
