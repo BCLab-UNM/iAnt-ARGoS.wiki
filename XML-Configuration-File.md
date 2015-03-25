@@ -46,67 +46,50 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
         </iAnt_controller>
     </controllers>
 
-1. **pheromoneRate = value**
+* **pheromoneRate = value**
 
     where value = probability of laying a pheromone, \(never)-[0.0, 20.0]-\(always)
 
-2. **pheromoneDecayRate = value**
+* **pheromoneDecayRate = value**
 
     where value = exponential decay rate, \(slow)-[0.0, 1.0]-\(fast)
 
-3. **travelGiveupProbability = value**
+* **travelGiveupProbability = value**
 
    where value = probability of giving up on traveling, \(low)-[0.0, 1.0]-\(high)
 
-4. **siteFidelityRate = value**
+* **siteFidelityRate = value**
 
     where value = probability of using site fidelity, \(never)-[0.0, 20.0]-\(always)
 
-5. **informedSearchDecay = value**
+* **informedSearchDecay = value**
 
     where value = exponential decay rate, \(slow)-[0.0, 1.0]-\(fast)
 
-6. searchRadius
+* **searchRadius = value**
 
-7. searchStepSize
+    where value = radius (in meters) where iAnt checks for nearby food after picking up food
 
-8. distanceTolerance
+* **searchStepSize = value**
 
-9. searchGiveupProbability
+    where value = distance (in meters) traveled per step during search before turning
 
-10. angleTolerance
+* **distanceTolerance = value**
 
-11. maxRobotSpeed
+    where value = distance (in meters) before the robot detects collisions
 
-12. uninformedSearchCorrelation
+* **searchGiveupProbability = value**
 
-### (under construction)
+    where value = probability of giving up on searching, \(low)-[0.0, 1.0]-\(high)
 
-    <!-- CONTROLLERS -->
-    <controllers>
-        <iAnt_controller id="iAnt_c" library="build/controllers/libiAnt_controller.so">
-            <actuators>
-                <differential_steering implementation="default"/>
-            </actuators>
-            <sensors>
-                <footbot_proximity implementation="default" show_rays="false"/>
-                <positioning implementation="default"/>
-            </sensors>
-            <params>
-                <CPFA pheromoneRate="5"
-                      pheromoneDecayRate="0.01"
-                      travelGiveupProbability="0.999999"
-                      siteFidelityRate="5"
-                      informedSearchDecay="0.001"
-                      searchRadius="1"
-                      searchStepSize="0.08"
-                      distanceTolerance="0.1"
-                      searchGiveupProbability="0.000001"
-                      angleTolerance="22.5"
-                      maxRobotSpeed="16.0"
-                      uninformedSearchCorrelation="13.25"/>
-            </params>
-        </iAnt_controller>
-    </controllers>
+* **angleTolerance = value**
 
-## The Nitty-Gritty
+    where value = angle used for collision detection calculations; input in XML is in degrees which is translated into radians for use within the sim
+
+* **maxRobotSpeed = value**
+
+    where value = robot speed used in simulation; the robot will either be stopped or turning/moving at this speed only
+
+* **uninformedSearchCorrelation = value**
+
+    where value = maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim
