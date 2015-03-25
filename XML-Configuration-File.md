@@ -8,7 +8,9 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
     1. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#framework-experiment)
 2. \<controllers>
     1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller)
-        1. \<params>
+        1. [\<actuators>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-actuators)
+        2. [\<sensors>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-sensors)
+        3. \<params>
             1. [\<CPFA>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-params-cpfa)
 
 ### \<framework> \<experiment>
@@ -37,6 +39,14 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 |:---------|:------------|
 | id | Arbitrary string ID used by ARGoS to identify this controller object. |
 | library | Relative to where ARGoS is run via the command line, this is the location in the file system of the shared object file (or dynamic library on Mac) with compiled iAnt_controller class code. |
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
+### \<controllers> \<iAnt_controller> \<actuators>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
+### \<controllers> \<iAnt_controller> \<sensors>
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
