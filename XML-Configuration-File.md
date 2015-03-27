@@ -5,7 +5,8 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 ## Features Organized by XML Tags
 
 1. \<framework>
-    1. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#framework-experiment)
+    1. [\<system>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#framework-system)
+    2. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#framework-experiment)
 2. \<controllers>
     1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller)
         1. [\<actuators>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-actuators)
@@ -13,6 +14,18 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
         3. \<params>
             1. [\<CPFA>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-params-cpfa)
 3. [\<loop_functions>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions)
+    1. \<simulation_settings>
+    2. \<random_distribution_0>
+    3. \<cluster_distribution_1>
+    4. \<powerLaw_distribution_2>
+4. arena
+    1. floor
+    2. distribute
+        1. position
+        2. orientation
+        3. entity
+            1. foot-bot
+                1. controller
 
 ### \<framework> \<experiment>
 
