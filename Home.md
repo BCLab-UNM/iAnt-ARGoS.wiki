@@ -6,7 +6,7 @@ TODO:
 
 1. [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 2. [information](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/ARGoS-Command-Line#iant-argos-command-line-tutorial) on using the command line and useful flags
-    * documentation on how to have output file generated, and a description of its contents
+    * [documentation](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/ARGoS-Command-Line#important-notes-about-file-output) on how to have output file generated, and a description of its contents
 3. Understanding ARGoS - breaking down the fundamental class structure
     * a description of how tags are placed
 4. installation guide additions and tweaks (currently in the [README.md](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos) of this repo)
