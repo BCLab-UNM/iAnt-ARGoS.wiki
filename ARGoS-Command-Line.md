@@ -40,4 +40,4 @@ To enable data file output, you must change the following flag in the ARGoS XML 
 | Loop Functions Flag | Value | Effect |
 |:--------------------|:------|:-------|
 | outputData | 0 | No data file output is generated for the experiment. |
-|            | 1 | After an experiment, ARGoS will create a file named iAntTagData.txt containing simulation run data. If this file was already created from a previous experiment, it will always be appended to. This file is always generated within the folder where ARGoS is run. |
+|            | 1 | After an experiment, ARGoS will create a file named iAntTagData.txt containing simulation run data. If this file was already created from a previous experiment it will always be appended to. This file is always generated locally where ARGoS is run. |
