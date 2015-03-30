@@ -25,7 +25,7 @@ The data recorded by this plugin includes:
 2. number of tags collected within the simulation's run time
 3. the random number seed; used to repeat past experiments
 
-In order to enable data file output, you must change the following flag in the ARGoS XML file:
+To enable data file output, you must change the following flag in the ARGoS XML file:
 
     <!-- LOOP FUNCTIONS -->
     <loop_functions ...>
