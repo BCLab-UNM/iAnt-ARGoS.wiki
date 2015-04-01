@@ -68,6 +68,16 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 
 ### \<controllers> \<iAnt_controller> \<actuators> \<differential_steering>
 
+    <controllers>
+        <iAnt_controller ... >
+            <actuators>
+                <differential_steering implementation="default"/>
+            </actuators>
+            ...
+            ...
+        </iAnt_controller>
+    </controllers>
+
 | Variable | Value | Description |
 |:---------|:------|:------------|
 | implementation | "default" | Do not change. Sets the default implementation for the actuator that changes the robot's speed. |
@@ -75,6 +85,17 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<controllers> \<iAnt_controller> \<sensors> \<footbot_proximity>
+
+    <controllers>
+        <iAnt_controller ... >
+            ...
+            <sensors>
+                <footbot_proximity implementation="default" show_rays="false"/>
+                ...
+            </sensors>
+            ...
+        </iAnt_controller>
+    </controllers>
 
 | Variable | Value | Description |
 |:---------|:------|:------------|
@@ -85,6 +106,17 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 
 ### \<controllers> \<iAnt_controller> \<sensors> \<positioning>
 
+    <controllers>
+        <iAnt_controller ... >
+            ...
+            <sensors>
+                ...
+                <positioning implementation="default"/>
+            </sensors>
+            ...
+        </iAnt_controller>
+    </controllers>
+
 | Variable | Value | Description |
 |:---------|:------|:------------|
 | implementation | "default" | Do not change. Sets the default implementation for the positioning sensor, i.e. the robot's compass. |
@@ -94,15 +126,15 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 ### \<controllers> \<iAnt_controller> \<params> \<CPFA>
 
     <controllers>
-        <iAnt_controller id="iAnt_c" library="build/controllers/libiAnt_controller.so">
+        <iAnt_controller ... >
             ...
             <params>
-                <CPFA pheromoneRate="5"
+                <CPFA pheromoneRate="10"
                       pheromoneDecayRate="0.01"
                       travelGiveupProbability="0.999999"
-                      siteFidelityRate="5"
+                      siteFidelityRate="10"
                       informedSearchDecay="0.001"
-                      searchRadius="1"
+                      searchRadius="1.0"
                       searchStepSize="0.08"
                       distanceTolerance="0.1"
                       searchGiveupProbability="0.000001"
@@ -145,20 +177,57 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<loop_functions> \<simulation_settings>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<loop_functions> \<random_distribution_0>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<loop_functions> \<cluster_distribution_1>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<loop_functions> \<powerLaw_distribution_2>
 
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<arena>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<arena> \<floor>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<arena> \<distribute> \<position>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<arena> \<distribute> \<orientation>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<arena> \<distribute> \<entity> \<foot-bot>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<arena> \<distribute> \<entity> \<foot-bot> \<controller>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<physics_engines> \<dynamics2d>
 
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<media> \<led>
 
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<visualization> \<qt-opengl> \<camera> \<placement>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
 ### \<visualization> \<qt-opengl> \<user_functions>
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
