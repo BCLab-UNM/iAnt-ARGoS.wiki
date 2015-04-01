@@ -10,7 +10,9 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
     1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller)
         1. \<actuators>
             1. \<differential_steering>
-        2. [\<sensors>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-sensors)
+        2. \<sensors>
+            1. \<footbot_proximity>
+            2. \<positioning>
         3. \<params>
             1. [\<CPFA>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-params-cpfa)
 3. [\<loop_functions>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions)
@@ -43,7 +45,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 
 | Variable | Data Type | Description |
 |:---------|:----------|:------------|
-| length | unsigned long int | length of the experiment in seconds; NOTE: length = 0 sets no time limit, the simulation will run until stopped manually (i.e., do not set to zero without GUI) |
+| length | unsigned long int | length of the experiment in seconds; NOTE: zero length sets no time limit, the simulation will run until stopped manually (i.e., do not set to zero without GUI) |
 | ticks_per_second | double | frames per second in the graphical user interface |
 | random_seed | unsigned long int | seed for random number generator |
 
@@ -66,13 +68,26 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 
 ### \<controllers> \<iAnt_controller> \<actuators> \<differential_steering>
 
-| Variable | | Description |
-|:---------|:-|:------------|
-| implementation | "default"| |
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| implementation | "default" | Do not change. Sets the default implementation for the actuator that changes the robot's speed. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
-### \<controllers> \<iAnt_controller> \<sensors>
+### \<controllers> \<iAnt_controller> \<sensors> \<footbot_proximity>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| implementation | "default" | Do not change. Sets the default implementation for the sensor that detects collisions. |
+| show_rays | "false" | Graphically displays collision detection in the GUI: set to "true" to turn this on. |
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
+### \<controllers> \<iAnt_controller> \<sensors> \<positioning>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| implementation | "default" | Do not change. Sets the default implementation for the positioning sensor, i.e. the robot's compass. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
@@ -98,20 +113,20 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
         </iAnt_controller>
     </controllers>
 
-| Variable          | Description                                                     |
-|:------------------|:----------------------------------------------------------------|
-| pheromoneRate           | probability of laying a pheromone, \(never)-[0.0, 20.0]-\(always)          |
-| pheromoneDecayRate      | exponential decay rate, \(slow)-[0.0, 1.0]-\(fast)                         |
-| travelGiveupProbability | probability of giving up on traveling, \(low)-[0.0, 1.0]-\(high)           |
-| siteFidelityRate        | probability of using site fidelity, \(never)-[0.0, 20.0]-\(always)         |
-| informedSearchDecay     | exponential decay rate, \(slow)-[0.0, 1.0]-\(fast)                         |
-| searchRadius            | radius (in meters) where iAnt checks for nearby food after picking up food |
-| searchStepSize          | distance (in meters) traveled per step during search before turning        |
-| distanceTolerance       | distance (in meters) before the robot detects collisions                   |
-| searchGiveupProbability | probability of giving up on searching, \(low)-[0.0, 1.0]-\(high)           |
-| angleTolerance          | angle used for collision detection calculations; input in XML is in degrees which is translated into radians for use within the sim |
-| maxRobotSpeed               | robot speed used in simulation; the robot will either be stopped or turning/moving at this speed only |
-| uninformedSearchCorrelation | maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
+| Variable | Value Range | Description |
+|:---------|:------------|:------------|
+| pheromoneRate | never_[0.0,20.0]_always | probability of laying a pheromone |
+| pheromoneDecayRate | slow_[0.0,1.0]_fast | exponential decay rate |
+| travelGiveupProbability | low_[0.0,1.0]_high | probability of giving up on traveling |
+| siteFidelityRate | never_[0.0,20.0]_always | probability of using site fidelity |
+| informedSearchDecay | slow_[0.0,1.0]_fast | exponential decay rate |
+| searchRadius | double | radius (in meters) where iAnt checks for nearby food after picking up food |
+| searchStepSize | double | distance (in meters) traveled per step during search before turning |
+| distanceTolerance | double | distance (in meters) before the robot detects collisions |
+| searchGiveupProbability | low_[0.0,1.0]_high | probability of giving up on searching |
+| angleTolerance | double (degrees) | angle used for collision detection calculations; input in XML is in degrees which is translated into radians for use within the sim |
+| maxRobotSpeed | double | robot speed used in simulation; the robot will either be stopped or turning/moving at this speed only |
+| uninformedSearchCorrelation | double (degrees) | maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
@@ -128,3 +143,22 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | label | Arbitrary string label that the ARGoS simulator uses as an ID for this loop functions object. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
+### \<loop_functions> \<simulation_settings>
+### \<loop_functions> \<random_distribution_0>
+### \<loop_functions> \<cluster_distribution_1>
+### \<loop_functions> \<powerLaw_distribution_2>
+
+### \<arena>
+### \<arena> \<floor>
+### \<arena> \<distribute> \<position>
+### \<arena> \<distribute> \<orientation>
+### \<arena> \<distribute> \<entity> \<foot-bot>
+### \<arena> \<distribute> \<entity> \<foot-bot> \<controller>
+
+### \<physics_engines> \<dynamics2d>
+
+### \<media> \<led>
+
+### \<visualization> \<qt-opengl> \<camera> \<placement>
+### \<visualization> \<qt-opengl> \<user_functions>
