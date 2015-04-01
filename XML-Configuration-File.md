@@ -8,7 +8,8 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
     1. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#framework-experiment)
 2. \<controllers>
     1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller)
-        1. [\<actuators>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-actuators)
+        1. \<actuators>
+            1. \<differential_steering>
         2. [\<sensors>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-sensors)
         3. \<params>
             1. [\<CPFA>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-params-cpfa)
@@ -40,11 +41,11 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
         <experiment length="1800" ticks_per_second="16" random_seed="1337"/>
     </framework>
 
-| Variable          | Description                                                     |
-|:------------------|:----------------------------------------------------------------|
-| length            | length of the experiment in seconds (0 = no time limit)         |
-| ticks_per_second  | frames per second in the graphical user interface               |
-| random_seed       | seed for random number generator (used for food placement, etc) |
+| Variable | Data Type | Description |
+|:---------|:----------|:------------|
+| length | unsigned long int | length of the experiment in seconds; NOTE: length = 0 sets no time limit, the simulation will run until stopped manually (i.e., do not set to zero without GUI) |
+| ticks_per_second | double | frames per second in the graphical user interface |
+| random_seed | unsigned long int | seed for random number generator |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
@@ -59,11 +60,15 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | Variable | Description |
 |:---------|:------------|
 | id | Arbitrary string ID used by ARGoS to identify this controller object. |
-| library | Relative to where ARGoS is run via the command line, this is the location in the file system of the shared object file (or dynamic library on Mac) with compiled iAnt_controller class code. |
+| library | Relative to where ARGoS is run via the command line, this is the location in the file system of the shared object file (or dynamic library on Mac) for compiled iAnt_controller class code. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
-### \<controllers> \<iAnt_controller> \<actuators>
+### \<controllers> \<iAnt_controller> \<actuators> \<differential_steering>
+
+| Variable | | Description |
+|:---------|:-|:------------|
+| implementation | "default"| |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
