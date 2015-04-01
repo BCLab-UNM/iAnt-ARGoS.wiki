@@ -25,6 +25,14 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
         3. entity
             1. foot-bot
                 1. controller
+5. physics_engines
+    1. dynamics2d
+6. media
+    1. led
+7. visualization
+    1. qt-opengl
+        1. camera
+        2. user_functions
 
 ### \<framework> \<experiment>
 
