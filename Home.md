@@ -4,9 +4,15 @@ Please excuse the mess. This wiki is currently under construction, but the goal 
 
 TODO:
 
-1. [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+1. complete [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
     * a description of how tags are placed
-2. [information](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/ARGoS-Command-Line#iant-argos-command-line-tutorial) on using the command line and useful flags
+    * default parameters for .argos defined properly
+        * IMPORTANT: stress the experiment time cannot = 0 (unlimited) when running w/o gui
+2. [information](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/ARGoS-Command-Line#iant-argos-command-line) on using the command line and useful flags
     * [documentation](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/ARGoS-Command-Line#important-notes-about-file-output) on how to have output file generated, and a description of its contents
 3. [Understanding ARGoS](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/Class-&-Object-Structure#understanding-the-argos-class-structure) - breaking down the fundamental class structure
 4. [installation guide](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos), currently in the README.md of this repo
+5. script tutorial for running argos
+6. add guide for downloading ARGoS examples
+7. comments in code!
+    - make notes about grid allignment
