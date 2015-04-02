@@ -178,17 +178,75 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 
 ### \<loop_functions> \<simulation_settings>
 
+    <loop_functions ... >
+        <simulation_settings     variableSeed="1"
+                                 outputData="1"
+                                 nestPosition="0.0, 0.0"
+                                 nestRadius="0.5"
+                                 foodRadius="0.05"
+                                 foodItemCount="100"
+                                 foodDistribution="2"/>
+        ...
+    </loop_functions>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| variableSeed | 0[off] or 1[on] only | When running multiple experiments in a row, this variable will increment the random seed by 1 each time the GUI is reset. |
+| outputData | 0[off] or 1[on] only | When running ARGoS, set this flag if you want the results appended to an output file. This file is named iAntTagData.txt. If the file doesn't exist, it is created in the directory where you run ARGoS; otherwise, the current file is appended to with new data each time an experiment is run. |
+| nestPosition | x[double], y[double] | Sets the (X,Y) coordinate for the center of the nest in the arena. |
+| nestRadius | double | Sets the radius of the nest from its (X,Y) position. |
+| foodItemCount | unsigned int | Sets the number of food items to be placed on the map. |
+| foodDistribution | 0, 1, 2 only | Sets the food distribution to be used. 0 = random, 1 = clustered, 2 = power law. |
+
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<loop_functions> \<random_distribution_0>
+
+    <loop_functions ... >
+        ...
+        <random_distribution_0/> <!-- no settings for this distribution -->
+        ...
+    </loop_functions>
+
+No settings currently exist for this distribution. However, in the future the foodItemCount variable from <simulation_settings> should be moved here as a parameter.
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<loop_functions> \<cluster_distribution_1>
 
+    <loop_functions ... >
+        ...
+        <cluster_distribution_1  numberOfClusters="10"
+                                 clusterWidthX="3"
+                                 clusterLengthY="3"/>
+        ...
+    </loop_functions>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| numberOfClusters | unsigned int | The total number of uniform clusters to place in the arena. |
+| clusterWidthX | unsigned int | The width of the cluster. |
+| clusterLengthY | unsigned int | The length of the cluster. |
+
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<loop_functions> \<powerLaw_distribution_2>
+
+    <loop_functions library="build/loop_functions/libiAnt_loop_functions.so"
+                    label="iAnt_loop_functions">
+        <simulation_settings     variableSeed="1"
+                                 outputData="1"
+                                 nestPosition="0.0, 0.0"
+                                 nestRadius="0.5"
+                                 foodRadius="0.05"
+                                 foodItemCount="100"
+                                 foodDistribution="2"/>
+        <random_distribution_0/> <!-- no settings for this distribution -->
+        <cluster_distribution_1  numberOfClusters="10"
+                                 clusterWidthX="3"
+                                 clusterLengthY="3"/>
+        <powerLaw_distribution_2 powerRank="4"/>
+    </loop_functions>
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
