@@ -2,7 +2,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 
 ## Features Organized by XML Tags
 1. \<framework>
-    1. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/wiki/%5B2%5D-XML-Configuration-File#framework-experiment)
+    1. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#framework-experiment)
 2. \<controllers>
     1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller)
         1. \<actuators>
