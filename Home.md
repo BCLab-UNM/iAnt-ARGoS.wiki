@@ -2,9 +2,11 @@
 
 Please excuse the mess. This wiki is currently under construction, but the goal is to transform this wiki into a comprehensive and useful user manual for the iAnt-ARGoS plugin.
 
+The first draft of the [XML Configuration File page](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File) is now complete! If you find any errors or have any questions please leave [a bug report](https://github.com/BCLab-UNM/iAnt-ARGoS/issues/new) on the repository page and I will make corrections and explanations where necessary.
+
 TODO:
 
-1. complete [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+1. enhance the [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
     * reorder description of output file to match order they are actually ouptut
     * a description of how tags are placed: explain how food distribution works
     * default parameters for .argos defined properly
