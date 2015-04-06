@@ -17,7 +17,6 @@ The first draft of the [XML Configuration File page](https://github.com/BCLab-UN
 ## TODO
 
 1. enhance the [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
-    * reorder description of output file to match order they are actually ouptut
     * a description of how tags are placed: explain how food distribution works
     * default parameters for .argos defined properly
         * IMPORTANT: stress the experiment time cannot = 0 (unlimited) when running w/o gui
