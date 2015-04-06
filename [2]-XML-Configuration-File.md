@@ -150,16 +150,16 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 |:---------|:------------|:------------|
 | pheromoneRate | never_[0.0,20.0]_always | probability of laying a pheromone |
 | pheromoneDecayRate | slow_[0.0,1.0]_fast | exponential decay rate |
-| travelGiveupProbability | low_[0.0,1.0]_high | probability of giving up on traveling |
+| travelGiveupProbability | low_[0.0,1.0]_high | probability of giving up on traveling; that is, the probability of switching to searching and giving up on travel |
 | siteFidelityRate | never_[0.0,20.0]_always | probability of using site fidelity |
 | informedSearchDecay | slow_[0.0,1.0]_fast | exponential decay rate |
-| searchRadius | double | radius (in meters) where iAnt checks for nearby food after picking up food |
+| searchRadius | double | radius where iAnt checks for nearby food after picking up food |
 | searchStepSize | double | distance (in meters) traveled per step during search before turning |
 | distanceTolerance | double | distance (in meters) before the robot detects collisions |
-| searchGiveupProbability | low_[0.0,1.0]_high | probability of giving up on searching |
+| searchGiveupProbability | low_[0.0,1.0]_high | probability of giving up on searching; that is, the probability of returning to the nest and giving up on search |
 | angleTolerance | double (degrees) | angle used for collision detection calculations; input in XML is in degrees which is translated into radians for use within the sim |
 | maxRobotSpeed | double | robot speed used in simulation; the robot will either be stopped or turning/moving at this speed only |
-| uninformedSearchCorrelation | double (degrees) | maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
+| uninformedSearchCorrelation | double (degrees) | (A.K.A. uniformed search variation) the maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
 
 \[[back to top]\]\[[home]\]
 
