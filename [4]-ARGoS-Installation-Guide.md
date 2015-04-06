@@ -52,6 +52,6 @@ An important note:
 
 * Please be aware that if Homebrew does not have the necessary permission ARGoS will not be properly linked during the installation and will not run. If you encounter problems during a Homebrew installation, you can use the following command in Terminal to diagnose the problem.
 
-```
-$ brew doctor
-```
+  ```
+  $ brew doctor
+  ```
