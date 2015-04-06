@@ -8,9 +8,9 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
     1. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#framework-experiment)
 2. \<controllers>
     1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller)
-        1. \<actuators>
-            1. \<differential_steering>
-        2. \<sensors>
+        1. [\<actuators>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-actuators)
+            1. [\<differential_steering>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-actuators-differential_steering)
+        2. [\<sensors>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-sensors)
             1. \<footbot_proximity>
             2. \<positioning>
         3. \<params>
@@ -268,107 +268,181 @@ The power rank distribution places tags in variable pile sizes according to the 
 | Variable | Value | Description |
 |:---------|:------|:------------|
 | size | double, double, double | Length x Width x Height; The size of the arena for the simulation. Typically, it isn't necessary to change the Height value from 0.0. |
-| center |||
+| center | double, double, double | (X,Y,Z); Coordinate location of the center of the arena. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<floor>
 
-    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
+    <arena ... >
         <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
-        <distribute>
-            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
-            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
-            <entity quantity="6" max_trials="200">
-                <foot-bot id="fb">
-                    <controller config="iAnt_c"/>
-                </foot-bot>
-            </entity>
-        </distribute>
+        ...
     </arena>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| id | string | Arbitrary string ID for the floor object in ARGoS. |
+| source | string | Do not change this. Connects the GetFloorColor function in the loop functions class to QT. |
+| pixels_per_meter | integer | Changes the pixel draw density in the simulation. Higher values produce better graphics but slow down the simulation. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<distribute> \<position>
 
-    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
-        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+    <arena ... >
+        ...
         <distribute>
             <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
-            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
-            <entity quantity="6" max_trials="200">
-                <foot-bot id="fb">
-                    <controller config="iAnt_c"/>
-                </foot-bot>
-            </entity>
+            ...
         </distribute>
     </arena>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| method | "uniform" | Uniform random distribution for the object defined within the distribute tag. |
+| min | x, y, 0.0 | Minimum position the distributed object can be placed in. |
+| max | x, y, 0.0 | Maximum position the distributed object can be placed in. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<distribute> \<orientation>
 
-    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
-        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+    <arena ... >
+        ...
         <distribute>
-            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
+            ...
             <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
+        </distribute>
+    </arena>
+
+The orientation determines which direction distributed objects are facing. In this context, we refer to the foot-bots and that they will be facing random directions when distributed into the arena.
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| method | "gaussian" | Use a Gaussian distribution. |
+| mean | 0.0, 0.0, 0.0 | (X, Y, Z); Set the mean (i.e. default) direction the robots are facing. |
+| std_dev | 360.0, 0.0, 0.0 | Set the standard deviation (in this case 360 degrees of rotation) that the robots might be turned from the mean. |
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+
+### \<arena> \<distribute> \<entity>
+
+    <arena ... >
+        ...
+        <distribute>
+            ...
             <entity quantity="6" max_trials="200">
-                <foot-bot id="fb">
-                    <controller config="iAnt_c"/>
-                </foot-bot>
+                ...
             </entity>
         </distribute>
     </arena>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| quantity | unsigned int | The number of robots to be placed in the simulation. |
+| max_trials | unsigned int | The number of attempts to make at placing a robot in the case of collisions with other bots or obstacles. More important when generating robots in confined spaces. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<distribute> \<entity> \<foot-bot>
 
-    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
-        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+    <arena ... >
+        ...
         <distribute>
-            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
-            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
-            <entity quantity="6" max_trials="200">
+            ...
+            <entity ... >
                 <foot-bot id="fb">
-                    <controller config="iAnt_c"/>
+                    ...
                 </foot-bot>
             </entity>
         </distribute>
     </arena>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| id | string | Arbitrary string identification for foot-bot objects in ARGoS. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<distribute> \<entity> \<foot-bot> \<controller>
 
-    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
-        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+    <arena ... >
+        ...
         <distribute>
-            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
-            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
-            <entity quantity="6" max_trials="200">
-                <foot-bot id="fb">
+            ...
+            <entity ... >
+                <foot-bot ... >
                     <controller config="iAnt_c"/>
                 </foot-bot>
             </entity>
         </distribute>
     </arena>
 
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| config | string | Configures the foot-bot robot to use the logic defined in the iAnt controller class. Use the string ID defined in the <iAnt_controller id="..."> tag defined in the <controllers> section of the ARGoS file. |
+
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<physics_engines> \<dynamics2d>
+
+    <physics_engines>
+        <dynamics2d id="dyn2d"/>
+    </physics_engines>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| id | string | The string ID of the physics engine used in ARGoS. Use the query command "argos3 -q physics_engines" to see a list of available engines. Dynamics2d is the default used. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<media> \<led>
 
+    <media>
+        <led id="leds"/>
+    </media>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| id | string | Required to use foot-bots in ARGoS. Defines the string ID of the LED lights used by the foot-bot robots which are by default not used with the iAnt simulation. |
+
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<visualization> \<qt-opengl> \<camera> \<placement>
 
+    <visualization>
+        <qt-opengl>
+            <camera>
+                <placement idx="0" position="0, 0, 10"
+                           look_at="0, 0, 0" lens_focal_length="25"/>
+                ...
+                <placement ... />
+                <placement idx="11" ... />
+            </camera>
+            ...
+        </qt-opengl>
+    </visualization>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| idx | [0,11] | The GUI has 12 camera buttons that can be set up with specific viewing values. |
+| position | x, y, z | The position of the camera above the arena. |
+| look_at | x, y, z | The position the camera is pointing towards from its defined position. |
+| lens_focal_length | double | Zoom value. Smaller values zoom out and greater values zoom in. |
+
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<visualization> \<qt-opengl> \<user_functions>
+
+    <visualization>
+        <qt-opengl>
+            ...
+            <user_functions label="iAnt_qt_user_functions"/>
+        </qt-opengl>
+    </visualization>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| label | "iAnt_qt_user_functions" | Registers the user functions class with qt-opengl. |
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
