@@ -1,4 +1,4 @@
-## How To: Run Experiments with iAnt-ARGoS
+## How To Run Experiments with iAnt-ARGoS
 
 ARGoS is run via the Terminal using the following command:
 
