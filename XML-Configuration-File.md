@@ -245,27 +245,30 @@ No settings currently exist for this distribution. However, in the future the fo
         <powerLaw_distribution_2 powerRank="4"/>
     </loop_functions>
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
+The power rank distribution places tags in variable pile sizes according to the following formula.
 
-| Variable | Value | Description |
-|:---------|:------|:------------|
-| powerRank | 0 | 0 tags placed |
-| | 1 | 1 tag placed |
+| Rank | Tags Placed | Piles Placed |
+|:-----|:------------|:-------------|
+| 0 | 0 | 0 |
+| 1 | 1 | 1 |
+| 2 | 8 | [1]2x2, [4]1x1 |
+| 3 | 48 | [1]4x4, [4]2x2, [16]1x1 |
+| 4 (default) | 256 | [1]8x8, [4]4x4, [16]2x2, [64]1x1 |
+| 5 | 1280 | [1]16x16, [4]8x8, [16]4x4, [64]2x2, [256]1x1 |
+| n | sum(4^i*2^[2(n-i+1)]); from i=0,...,(n - 1) | [4^0]2^(n-1)x2^(n-1), [4^1]2^(n-2)x2^(n-2), ..., [4^(n-1)]2^0x2^0 |
+
+[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena>
 
     <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
-        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
-        <distribute>
-            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
-            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
-            <entity quantity="6" max_trials="200">
-                <foot-bot id="fb">
-                    <controller config="iAnt_c"/>
-                </foot-bot>
-            </entity>
-        </distribute>
+        ...
     </arena>
+
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| size | double, double, double | Length x Width x Height; The size of the arena for the simulation. Typically, it isn't necessary to change the Height value from 0.0. |
+| center |||
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
