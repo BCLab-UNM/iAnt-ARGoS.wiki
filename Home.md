@@ -1,6 +1,9 @@
 # Welcome to the iAnt-ARGoS wiki!
 
-This wiki is intended to serve as a comprehensive user manual for the iAnt-ARGoS plugin. Click [here](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos) for the readme and quick start installation guide.
+This wiki is intended to serve as a comprehensive user manual for the iAnt-ARGoS plugin.
+
+* Click [here](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos) for the readme and quick start installation guide.
+* Click [here](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki#frequently-asked-questions) to skip ahead to this wiki's FAQ.
 
 Below are helpful links to important information and guides that will help you get up and running with ARGoS and with the iAnt-ARGoS CPFA simulation plugin.
 
