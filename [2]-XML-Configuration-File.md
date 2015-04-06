@@ -4,15 +4,15 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 1. \<framework>
     1. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#framework-experiment)
 2. \<controllers>
-    1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller)
+    1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller)
         1. \<actuators>
-            * [\<differential_steering>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-actuators-differential_steering)
+            * [\<differential_steering>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-actuators-differential_steering)
         2. \<sensors>
-            * [\<footbot_proximity>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-sensors-footbot_proximity)
-            * [\<positioning>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-sensors-positioning)
+            * [\<footbot_proximity>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-sensors-footbot_proximity)
+            * [\<positioning>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-sensors-positioning)
         3. \<params>
-            * [\<CPFA>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-params-cpfa)
-3. [\<loop_functions>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/wiki/%5B2%5D-XML-Configuration-File#loop_functions)
+            * [\<CPFA>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-params-cpfa)
+3. [\<loop_functions>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#loop_functions)
     1. [\<simulation_settings>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#loop_functions-simulation_settings)
     2. [\<random_distribution_0>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#loop_functions-random_distribution_0)
     3. [\<cluster_distribution_1>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#loop_functions-cluster_distribution_1)
