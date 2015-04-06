@@ -4,7 +4,17 @@ Please excuse the mess. This wiki is currently under construction, but the goal 
 
 The first draft of the [XML Configuration File page](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File) is now complete! If you find any errors or have any questions please leave [a bug report](https://github.com/BCLab-UNM/iAnt-ARGoS/issues/new) on the repository page and I will make corrections and explanations where necessary.
 
-TODO:
+## Frequently Asked Questions
+
+[CPFA parameters]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#controllers-iant_controller-params-cpfa
+[number of robots]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#arena-distribute-entity
+
+|   |   |
+|:--|:--|
+| How do I edit CPFA parameters? | [CPFA Parameters] are passed into ARGoS via the XML configuration file. |
+| How do I change the number of robots? | The [number of robots] in the simulation are adjusted via the XML configuration file. |
+
+## TODO
 
 1. enhance the [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
     * reorder description of output file to match order they are actually ouptut
