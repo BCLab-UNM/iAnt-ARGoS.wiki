@@ -1,3 +1,6 @@
+[back to top]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File
+[home]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki
+
 ARGoS accepts a user defined XML file as input in order to set up variables for an experiment. The outline below summarizes all of the major features of the XML file with links to information explaining specific sections in detail.
 
 ## Features Organized by XML Tags
@@ -47,7 +50,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | ticks_per_second | double | frames per second in the graphical user interface |
 | random_seed | unsigned long int | seed for random number generator |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<controllers> \<iAnt_controller>
 
@@ -62,7 +65,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | id | Arbitrary string ID used by ARGoS to identify this controller object. |
 | library | Relative to where ARGoS is run via the command line, this is the location in the file system of the shared object file (or dynamic library on Mac) for compiled iAnt_controller class code. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<controllers> \<iAnt_controller> \<actuators> \<differential_steering>
 
@@ -80,7 +83,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 |:---------|:------|:------------|
 | implementation | "default" | Do not change. Sets the default implementation for the actuator that changes the robot's speed. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<controllers> \<iAnt_controller> \<sensors> \<footbot_proximity>
 
@@ -100,7 +103,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | implementation | "default" | Do not change. Sets the default implementation for the sensor that detects collisions. |
 | show_rays | "false" | Graphically displays collision detection in the GUI: set to "true" to turn this on. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<controllers> \<iAnt_controller> \<sensors> \<positioning>
 
@@ -119,7 +122,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 |:---------|:------|:------------|
 | implementation | "default" | Do not change. Sets the default implementation for the positioning sensor, i.e. the robot's compass. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<controllers> \<iAnt_controller> \<params> \<CPFA>
 
@@ -158,7 +161,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | maxRobotSpeed | double | robot speed used in simulation; the robot will either be stopped or turning/moving at this speed only |
 | uninformedSearchCorrelation | double (degrees) | maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<loop_functions>
 
@@ -172,7 +175,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | library | Relative to where ARGoS is run via the command line, this is the location in the file system of the shared object file (or dynamic library on Mac) with compiled iAnt_loop_functions class code. |
 | label | Arbitrary string label that the ARGoS simulator uses as an ID for this loop functions object. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<loop_functions> \<simulation_settings>
 
@@ -196,7 +199,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | foodItemCount | unsigned int | Sets the number of food items to be placed on the map. |
 | foodDistribution | 0, 1, 2 only | Sets the food distribution to be used. 0 = random, 1 = clustered, 2 = power law. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<loop_functions> \<random_distribution_0>
 
@@ -210,7 +213,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 
 No settings currently exist for this distribution. However, in the future the foodItemCount variable from \<simulation_settings> should be moved here as a parameter.
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<loop_functions> \<cluster_distribution_1>
 
@@ -230,7 +233,7 @@ No settings currently exist for this distribution. However, in the future the fo
 | clusterWidthX | unsigned int | The width of the cluster. |
 | clusterLengthY | unsigned int | The length of the cluster. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<loop_functions> \<powerLaw_distribution_2>
 
@@ -255,7 +258,7 @@ The power rank distribution places tags in variable pile sizes according to the 
 | 5 | 1280 | [1]16x16, [4]8x8, [16]4x4, [64]2x2, [256]1x1 |
 | n | sum(4^i*2^[2(n-i+1)]); from i=0,...,(n - 1) | [4^0]2^(n-1)x2^(n-1), [4^1]2^(n-2)x2^(n-2), ..., [4^(n-1)]2^0x2^0 |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<arena>
 
@@ -268,7 +271,7 @@ The power rank distribution places tags in variable pile sizes according to the 
 | size | double, double, double | Length x Width x Height; The size of the arena for the simulation. Typically, it isn't necessary to change the Height value from 0.0. |
 | center | double, double, double | (X,Y,Z); Coordinate location of the center of the arena. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<arena> \<floor>
 
@@ -283,7 +286,7 @@ The power rank distribution places tags in variable pile sizes according to the 
 | source | string | Do not change this. Connects the GetFloorColor function in the loop functions class to QT. |
 | pixels_per_meter | integer | Changes the pixel draw density in the simulation. Higher values produce better graphics but slow down the simulation. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<arena> \<distribute> \<position>
 
@@ -301,7 +304,7 @@ The power rank distribution places tags in variable pile sizes according to the 
 | min | x, y, 0.0 | Minimum position the distributed object can be placed in. |
 | max | x, y, 0.0 | Maximum position the distributed object can be placed in. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<arena> \<distribute> \<orientation>
 
@@ -321,7 +324,7 @@ The orientation determines which direction distributed objects are facing. In th
 | mean | 0.0, 0.0, 0.0 | (X, Y, Z); Set the mean (i.e. default) direction the robots are facing. |
 | std_dev | 360.0, 0.0, 0.0 | Set the standard deviation (in this case 360 degrees of rotation) that the robots might be turned from the mean. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<arena> \<distribute> \<entity>
 
@@ -340,7 +343,7 @@ The orientation determines which direction distributed objects are facing. In th
 | quantity | unsigned int | The number of robots to be placed in the simulation. |
 | max_trials | unsigned int | The number of attempts to make at placing a robot in the case of collisions with other bots or obstacles. More important when generating robots in confined spaces. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<arena> \<distribute> \<entity> \<foot-bot>
 
@@ -360,7 +363,7 @@ The orientation determines which direction distributed objects are facing. In th
 |:---------|:------|:------------|
 | id | string | Arbitrary string identification for foot-bot objects in ARGoS. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<arena> \<distribute> \<entity> \<foot-bot> \<controller>
 
@@ -380,7 +383,7 @@ The orientation determines which direction distributed objects are facing. In th
 |:---------|:------|:------------|
 | config | string | Configures the foot-bot robot to use the logic defined in the iAnt controller class. Use the string ID defined in the <iAnt_controller id="..."> tag defined in the <controllers> section of the ARGoS file. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<physics_engines> \<dynamics2d>
 
@@ -392,7 +395,7 @@ The orientation determines which direction distributed objects are facing. In th
 |:---------|:------|:------------|
 | id | string | The string ID of the physics engine used in ARGoS. Use the query command "argos3 -q physics_engines" to see a list of available engines. Dynamics2d is the default used. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<media> \<led>
 
@@ -404,7 +407,7 @@ The orientation determines which direction distributed objects are facing. In th
 |:---------|:------|:------------|
 | id | string | Required to use foot-bots in ARGoS. Defines the string ID of the LED lights used by the foot-bot robots which are by default not used with the iAnt simulation. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<visualization> \<qt-opengl> \<camera> \<placement>
 
@@ -428,7 +431,7 @@ The orientation determines which direction distributed objects are facing. In th
 | look_at | x, y, z | The position the camera is pointing towards from its defined position. |
 | lens_focal_length | double | Zoom value. Smaller values zoom out and greater values zoom in. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+\[[back to top]\]\[[home]\]
 
 ### \<visualization> \<qt-opengl> \<user_functions>
 
@@ -443,7 +446,4 @@ The orientation determines which direction distributed objects are facing. In th
 |:---------|:------|:------------|
 | label | "iAnt_qt_user_functions" | Registers the user functions class with qt-opengl. |
 
-[\[back to top\]][\[home\]]
-
-[\[back to top\]]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File
-[\[home\]]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki
+\[[back to top]\]\[[home]\]
