@@ -38,11 +38,9 @@ Below are helpful links to important information and guides that will help you g
 1. Enhance and maintain the [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File).
     1. Add more clear information on default values for XML variables.
     2. Make sure all links work properly.
-    3. Review and edit wiki pages for clarity and depth of information.
-2. Write a [guide](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B1%5D-Running-Experiments) on how to run experiments.
-3. Write a schematic guide to the iAnt class structure.
-4. Write a detailed [installation guide](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos). Currently, the README.md of this repository contains a very brief version.
-5. Write a script tutorial for running ARGoS and setting up multi-experiment runs.
-6. Write a guide for downloading and using the ARGoS examples.
-7. Document and comment ARGoS code!
+    3. Review and edit page for clarity and depth of information.
+2. Write a schematic guide to the iAnt class structure.
+3. Write a script tutorial for running ARGoS and setting up multi-experiment runs.
+4. Write a detailed guide for downloading and using the ARGoS examples.
+5. Document and comment the ARGoS code!
     - Make notes about grid allignment: i.e., (X,Y) coordinate system is reversed and mirrored!
