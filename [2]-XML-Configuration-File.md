@@ -211,7 +211,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
         ...
     </loop_functions>
 
-No settings currently exist for this distribution. However, in the future the foodItemCount variable from \<simulation_settings> should be moved here as a parameter.
+No settings currently exist for this distribution. However, in the future the foodItemCount variable from \<simulation_settings> should be moved here as a parameter. Food tags are randomly distributed across the entire arena space.
 
 \[[back to top]\]\[[home]\]
 
@@ -232,6 +232,8 @@ No settings currently exist for this distribution. However, in the future the fo
 | numberOfClusters | unsigned int | The total number of uniform clusters to place in the arena. |
 | clusterWidthX | unsigned int | The width of the cluster. |
 | clusterLengthY | unsigned int | The length of the cluster. |
+
+A set number of clusters of exactly the same size are randomly distributed across the arena space.
 
 \[[back to top]\]\[[home]\]
 
