@@ -50,7 +50,9 @@ An important note:
 
 An important note:
 
-* Please be aware that if Homebrew does not have the necessary permission ARGoS will not be properly linked during the installation and will not run. If you encounter problems during a Homebrew installation, you can use the following command in Terminal to diagnose the problem.
+* Please be aware that if Homebrew does not have the necessary permissions ARGoS will not be properly linked during installation and will not run.
+
+* If you encounter problems during a Homebrew installation, you can use the following command in Terminal to help diagnose the problem.
 
   ```
   $ brew doctor
