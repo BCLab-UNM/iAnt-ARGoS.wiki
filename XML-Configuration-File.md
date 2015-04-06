@@ -19,7 +19,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
     1. [\<simulation_settings>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-simulation_settings)
     2. [\<random_distribution_0>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-random_distribution_0)
     3. [\<cluster_distribution_1>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-cluster_distribution_1)
-    4. [\<powerLaw_distribution_2>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-powerLaw_distribution_3)
+    4. [\<powerLaw_distribution_2>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-powerLaw_distribution_2)
 4. [\<arena>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena)
     1. [\<floor>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena-floor)
     2. \<distribute>
