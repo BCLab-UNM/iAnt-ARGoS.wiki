@@ -443,4 +443,7 @@ The orientation determines which direction distributed objects are facing. In th
 |:---------|:------|:------------|
 | label | "iAnt_qt_user_functions" | Registers the user functions class with qt-opengl. |
 
-[\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File)
+[\[back to top\]][\[home\]]
+
+[\[back to top\]]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File
+[\[home\]]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki
