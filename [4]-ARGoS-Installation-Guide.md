@@ -19,7 +19,7 @@ ARGoS is available for Linux and Macintosh systems. It is currently not supporte
 
 An important note:
 
-    * Be aware that when installing an upgraded or brand new install of ARGoS that there are several dependencies. The most frequent source of installation problems can come from QT-Opengl. If you get installation errors or warnings, make sure you have installed all required packages that are listed in the error messages.
+* Be aware that when installing an upgraded or brand new install of ARGoS that there are several dependencies. The most frequent source of installation problems can come from QT-Opengl. If you get installation errors or warnings, make sure you have installed all required packages that are listed in the error messages.
 
 ###Macintosh Installation
 
@@ -48,8 +48,10 @@ An important note:
     $ brew upgrade argos3
     ```
 
-Please be aware that if Homebrew does not have the necessary permission ARGoS will not be properly linked during the installation and will not run. If you encounter problems during a Homebrew installation, you can use the following command in Terminal to diagnose the problem:
+An important note:
 
-    ```
-    $ brew doctor
-    ```
+* Please be aware that if Homebrew does not have the necessary permission ARGoS will not be properly linked during the installation and will not run. If you encounter problems during a Homebrew installation, you can use the following command in Terminal to diagnose the problem.
+
+```
+$ brew doctor
+```
