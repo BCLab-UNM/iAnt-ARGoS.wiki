@@ -1,8 +1,15 @@
 # Welcome to the iAnt-ARGoS wiki!
 
-Please excuse the mess. This wiki is currently under construction, but the goal is to transform this wiki into a comprehensive and useful user manual for the iAnt-ARGoS plugin.
+This wiki is intended to serve as a comprehensive user manual for the iAnt-ARGoS plugin. Click [here](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos) for the readme and quick start installation guide.
 
-The first draft of the [XML Configuration File page](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File) is now complete! If you find any errors or have any questions please leave [a bug report](https://github.com/BCLab-UNM/iAnt-ARGoS/issues/new) on the repository page and I will make corrections and explanations where necessary.
+Below are helpful links to important information and guides that will help you get up and running with ARGoS and with the iAnt-ARGoS CPFA simulation plugin.
+
+## Table Of Contents
+
+1. [Running Experiments](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B1%5D-Running-Experiments): How to run experiments and get started with the iAnt-ARGoS plugin.
+2. [XML Configuration File](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File): Complete breakdown of the XML configuration file required to run an ARGoS experiment using iAnts.
+3. [Compiling iAnt Code](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B3%5D-Compiling-iAnt-Code): An extension of the quick start guide in the README.md file with additional information.
+4. [ARGoS Installation Guide](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B4%5D-ARGoS-Installation-Guide): An extension of the quick start guide in the README.md file with additional information.
 
 ## Frequently Asked Questions
 
