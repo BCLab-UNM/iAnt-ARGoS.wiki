@@ -203,7 +203,9 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 ### \<loop_functions> \<random_distribution_0>
 
     <loop_functions ... >
-        ...
+        <simulation_settings     ...
+                                 ...
+                                 foodDistribution="0"/>
         <random_distribution_0/> <!-- no settings for this distribution -->
         ...
     </loop_functions>
@@ -215,7 +217,9 @@ No settings currently exist for this distribution. However, in the future the fo
 ### \<loop_functions> \<cluster_distribution_1>
 
     <loop_functions ... >
-        ...
+        <simulation_settings     ...
+                                 ...
+                                 foodDistribution="1"/>
         <cluster_distribution_1  numberOfClusters="10"
                                  clusterWidthX="3"
                                  clusterLengthY="3"/>
@@ -234,43 +238,119 @@ No settings currently exist for this distribution. However, in the future the fo
 
     <loop_functions library="build/loop_functions/libiAnt_loop_functions.so"
                     label="iAnt_loop_functions">
-        <simulation_settings     variableSeed="1"
-                                 outputData="1"
-                                 nestPosition="0.0, 0.0"
-                                 nestRadius="0.5"
-                                 foodRadius="0.05"
-                                 foodItemCount="100"
+        <simulation_settings     ...
+                                 ...
                                  foodDistribution="2"/>
-        <random_distribution_0/> <!-- no settings for this distribution -->
-        <cluster_distribution_1  numberOfClusters="10"
-                                 clusterWidthX="3"
-                                 clusterLengthY="3"/>
+        ...
         <powerLaw_distribution_2 powerRank="4"/>
     </loop_functions>
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
+| Variable | Value | Description |
+|:---------|:------|:------------|
+| powerRank | 0 | 0 tags placed |
+| | 1 | 1 tag placed |
+
 ### \<arena>
+
+    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
+        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+        <distribute>
+            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
+            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
+            <entity quantity="6" max_trials="200">
+                <foot-bot id="fb">
+                    <controller config="iAnt_c"/>
+                </foot-bot>
+            </entity>
+        </distribute>
+    </arena>
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<floor>
 
+    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
+        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+        <distribute>
+            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
+            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
+            <entity quantity="6" max_trials="200">
+                <foot-bot id="fb">
+                    <controller config="iAnt_c"/>
+                </foot-bot>
+            </entity>
+        </distribute>
+    </arena>
+
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<distribute> \<position>
+
+    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
+        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+        <distribute>
+            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
+            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
+            <entity quantity="6" max_trials="200">
+                <foot-bot id="fb">
+                    <controller config="iAnt_c"/>
+                </foot-bot>
+            </entity>
+        </distribute>
+    </arena>
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<distribute> \<orientation>
 
+    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
+        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+        <distribute>
+            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
+            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
+            <entity quantity="6" max_trials="200">
+                <foot-bot id="fb">
+                    <controller config="iAnt_c"/>
+                </foot-bot>
+            </entity>
+        </distribute>
+    </arena>
+
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<distribute> \<entity> \<foot-bot>
 
+    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
+        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+        <distribute>
+            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
+            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
+            <entity quantity="6" max_trials="200">
+                <foot-bot id="fb">
+                    <controller config="iAnt_c"/>
+                </foot-bot>
+            </entity>
+        </distribute>
+    </arena>
+
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
 ### \<arena> \<distribute> \<entity> \<foot-bot> \<controller>
+
+    <arena size="10.0, 10.0, 0.0" center="0.0, 0.0, 0.0">
+        <floor id="floor" source="loop_functions" pixels_per_meter="50"/>
+        <distribute>
+            <position method="uniform" min="-1, -1, 0" max="1, 1, 0"/>
+            <orientation method="gaussian" mean="0, 0, 0" std_dev="360, 0, 0"/>
+            <entity quantity="6" max_trials="200">
+                <foot-bot id="fb">
+                    <controller config="iAnt_c"/>
+                </foot-bot>
+            </entity>
+        </distribute>
+    </arena>
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
