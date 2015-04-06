@@ -1,6 +1,4 @@
-(under construction)
-
-ARGoS accepts a user defined XML file as input in order to set up variables for an experiment.
+ARGoS accepts a user defined XML file as input in order to set up variables for an experiment. The outline below summarizes all of the major features of the XML file with links to information explaining specific sections in detail.
 
 ## Features Organized by XML Tags
 
