@@ -32,7 +32,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
     1. [\<dynamics2d>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#physics_engines-dynamics2d)
 6. \<media>
     1. [\<led>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#media-led)
-7. \<visualization>
+7. [\<visualization>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#visualization)
     1. \<qt-opengl>
         1. \<camera>
             * [\<placement>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#visualization-qt-opengl-camera-placement)
@@ -411,6 +411,23 @@ The orientation determines which direction distributed objects are facing. In th
 
 \[[back to top]\]\[[home]\]
 
+### \<visualization>
+
+    <visualization>
+        ...
+    </visualization>
+
+The settings contained inside of this tag adjust how the arena is viewed in the ARGoS GUI. Also, in order to run ARGoS without an active GUI comment out this section of the XML.
+
+    <!-- for example, remove GUI/visualization like this
+    <visualization>
+        ...
+    </visualization>
+    -->
+
+PLEASE NOTE: If you remove the GUI, do not run experiments with [length](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#framework-experiment) equal to zero as it will cause ARGoS to run indefinitely until canceled and will not properly log data.
+
+\[[back to top]\]\[[home]\]
 ### \<visualization> \<qt-opengl> \<camera> \<placement>
 
     <visualization>
