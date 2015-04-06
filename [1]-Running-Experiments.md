@@ -29,8 +29,8 @@ ARGoS provides methods for data output to files. However, the primary way to col
 
 The data recorded by this plugin includes:
 
-1. time in minutes of the simulation
-2. number of tags collected within the simulation's run time
+1. number of tags collected within the simulation's run time
+2. time in minutes of the simulation
 3. the random number seed; used to repeat past experiments
 
 To enable data file output, you must change the following flag in the ARGoS XML file:
