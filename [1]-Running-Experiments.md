@@ -30,23 +30,25 @@ ARGoS provides methods for data output to files. However, the primary way to col
 The data recorded by this plugin includes:
 
 1. number of tags collected within the simulation's run time
+
 2. time in minutes of the simulation
+
 3. the random number seed; used to repeat past experiments
 
-    tags_collected, time_in_minutes, random_seed
-    39, 1, 1337
-    25, 0, 1337
-    5, 1, 1337
-    111, 19, 1337
-    241, 66, 1337
-    4, 0, 1338
-    53, 53, 1337
-    41, 60, 1337
-    36, 35, 1338
-    84, 22, 1337
-    177, 60, 1337
-    180, 60, 1338
-    177, 60, 1337
+        tags_collected, time_in_minutes, random_seed
+        39, 1, 1337
+        25, 0, 1337
+        5, 1, 1337
+        111, 19, 1337
+        241, 66, 1337
+        4, 0, 1338
+        53, 53, 1337
+        41, 60, 1337
+        36, 35, 1338
+        84, 22, 1337
+        177, 60, 1337
+        180, 60, 1338
+        177, 60, 1337
 
 To enable data file output, you must change the following flag in the ARGoS XML file:
 
