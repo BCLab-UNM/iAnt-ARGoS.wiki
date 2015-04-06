@@ -8,34 +8,35 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
     1. [\<experiment>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#framework-experiment)
 2. \<controllers>
     1. [\<iAnt_controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller)
-        1. [\<actuators>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-actuators)
+        1. \<actuators>
             1. [\<differential_steering>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-actuators-differential_steering)
-        2. [\<sensors>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-sensors)
-            1. \<footbot_proximity>
-            2. \<positioning>
+        2. \<sensors>
+            1. [\<footbot_proximity>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-sensors-footbot_proximity)
+            2. [\<positioning>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-sensors-positioning)
         3. \<params>
             1. [\<CPFA>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#controllers-iant_controller-params-cpfa)
 3. [\<loop_functions>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions)
-    1. \<simulation_settings>
-    2. \<random_distribution_0>
-    3. \<cluster_distribution_1>
-    4. \<powerLaw_distribution_2>
-4. arena
-    1. floor
-    2. distribute
-        1. position
-        2. orientation
-        3. entity
-            1. foot-bot
-                1. controller
-5. physics_engines
-    1. dynamics2d
-6. media
-    1. led
-7. visualization
-    1. qt-opengl
-        1. camera
-        2. user_functions
+    1. [\<simulation_settings>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-simulation_settings)
+    2. [\<random_distribution_0>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-random_distribution_0)
+    3. [\<cluster_distribution_1>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-cluster_distribution_1)
+    4. [\<powerLaw_distribution_2>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#loop_functions-powerLaw_distribution_3)
+4. [\<arena>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena)
+    1. [\<floor>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena-floor)
+    2. \<distribute>
+        1. [\<position>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena-distribute-position)
+        2. [\<orientation>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena-distribute-orientation)
+        3. [\<entity>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena-distribute-entity)
+            1. [\<foot-bot>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena-distribute-entity-foot-bot)
+                1. [\<controller>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#arena-distribute-entity-foot-bot-controller)
+5. \<physics_engines>
+    1. [\<dynamics2d>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#physics_engines-dynamics2d)
+6. \<media>
+    1. [\<led>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#media-led)
+7. \<visualization>
+    1. \<qt-opengl>
+        1. \<camera>
+            1. [\<placement>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#visualization-qt-opengl-camera-placement)
+        2. [\<user_functions>](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File#visualization-qt-opengl-user_functions)
 
 ### \<framework> \<experiment>
 
