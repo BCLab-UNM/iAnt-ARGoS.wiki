@@ -5,11 +5,15 @@ Please excuse the mess. This wiki is currently under construction, but the goal 
 TODO:
 
 1. complete [XML file tutorial](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
-    * a description of how tags are placed
+    * reorder description of output file to match order they are actually ouptut
+    * a description of how tags are placed: explain how food distribution works
     * default parameters for .argos defined properly
         * IMPORTANT: stress the experiment time cannot = 0 (unlimited) when running w/o gui
-2. [information](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/Running-Experiments#iant-argos-command-line) on using the command line and useful flags
+2. [information](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/Running-Experiments#iant-argos-command-line) on running experiments and useful flags
     * [documentation](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/Running-Experiments#important-notes-about-file-output) on how to have output file generated, and a description of its contents
+    * put this in run experiments: to change number of bots change quantity: <entity quantity="20" max_trials="200">
+    * To turn off sim: COMMENT out viz in .xml .argos file
+
 3. [Understanding ARGoS](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/Class-&-Object-Structure#understanding-the-argos-class-structure) - breaking down the fundamental class structure
 4. [installation guide](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos), currently in the README.md of this repo
 5. script tutorial for running argos
