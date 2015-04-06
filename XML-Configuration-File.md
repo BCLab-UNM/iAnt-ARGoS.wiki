@@ -211,7 +211,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
         ...
     </loop_functions>
 
-No settings currently exist for this distribution. However, in the future the foodItemCount variable from <simulation_settings> should be moved here as a parameter.
+No settings currently exist for this distribution. However, in the future the foodItemCount variable from \<simulation_settings> should be moved here as a parameter.
 
 [\[back to top\]](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/XML-Configuration-File)
 
