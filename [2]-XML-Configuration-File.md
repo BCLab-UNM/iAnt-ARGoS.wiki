@@ -159,7 +159,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | searchGiveupProbability | low_[0.0,1.0]_high | probability of giving up on searching; that is, the probability of returning to the nest and giving up on search |
 | angleTolerance | double (degrees) | angle used for collision detection calculations; input in XML is in degrees which is translated into radians for use within the sim |
 | maxRobotSpeed | double | robot speed used in simulation; the robot will either be stopped or turning/moving at this speed only |
-| uninformedSearchCorrelation | double (degrees) | (A.K.A. uniformed search variation) the maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
+| uninformedSearchCorrelation | double (degrees) | (AKA uniformed search variation) the maximum angle range robot can turn between steps during search; input in XML is in degrees which is translated into radians for use within the sim |
 
 \[[back to top]\]\[[home]\]
 
