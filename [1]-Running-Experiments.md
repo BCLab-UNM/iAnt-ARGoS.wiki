@@ -27,6 +27,23 @@ You can view additional ARGoS help information at any time by running the follow
 
 ARGoS provides methods for data output to files. However, the primary way to collect data with this plugin is to set a data output flag in the XML configuration file.
 
+To enable data file output, you must change the following flag in the ARGoS XML file:
+
+    <!-- LOOP FUNCTIONS -->
+    <loop_functions ...>
+        <simulation_settings     ...
+                                 outputData="1"
+                                 ...
+                                 .../>
+        ...
+        ...
+    </loop_functions>
+
+| Loop Functions Flag | Value | Effect |
+|:--------------------|:------|:-------|
+| outputData | 0 | No data file output is generated for the experiment. |
+|            | 1 | After an experiment, ARGoS will create a file named iAntTagData.txt containing simulation run data. If this file was already created from a previous experiment it will always be appended to. This file is always generated locally where ARGoS is run. |
+
 The data recorded by this plugin includes:
 
 1. number of tags collected within the simulation's run time
@@ -49,20 +66,3 @@ The data recorded by this plugin includes:
         177, 60, 1337
         180, 60, 1338
         177, 60, 1337
-
-To enable data file output, you must change the following flag in the ARGoS XML file:
-
-    <!-- LOOP FUNCTIONS -->
-    <loop_functions ...>
-        <simulation_settings     ...
-                                 outputData="1"
-                                 ...
-                                 .../>
-        ...
-        ...
-    </loop_functions>
-
-| Loop Functions Flag | Value | Effect |
-|:--------------------|:------|:-------|
-| outputData | 0 | No data file output is generated for the experiment. |
-|            | 1 | After an experiment, ARGoS will create a file named iAntTagData.txt containing simulation run data. If this file was already created from a previous experiment it will always be appended to. This file is always generated locally where ARGoS is run. |
