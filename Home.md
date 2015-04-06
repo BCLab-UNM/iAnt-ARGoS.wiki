@@ -7,7 +7,7 @@ Below are helpful links to important information and guides that will help you g
 ## Table Of Contents
 
 1. [Running Experiments](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B1%5D-Running-Experiments): How to run experiments and get started with the iAnt-ARGoS plugin.
-2. [XML Configuration File](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File): Complete breakdown of the XML configuration file required to run an ARGoS experiment using iAnts.
+2. [XML Configuration File](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File): Here is a complete breakdown of the XML configuration file that is required to run an ARGoS experiment using iAnts.
 3. [Compiling iAnt Code](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B3%5D-Compiling-iAnt-Code): An extension of the quick start guide in the README.md file with additional information.
 4. [ARGoS Installation Guide](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B4%5D-ARGoS-Installation-Guide): An extension of the quick start guide in the README.md file with additional information.
 
