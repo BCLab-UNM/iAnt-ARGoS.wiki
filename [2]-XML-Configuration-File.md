@@ -419,7 +419,7 @@ The orientation determines which direction distributed objects are facing. In th
 
 The settings contained inside of this tag adjust how the arena is viewed in the ARGoS GUI. Also, in order to run ARGoS without an active GUI comment out this section of the XML.
 
-    <!-- for example, remove GUI/visualization like this
+    <!-- for example, remove the GUI/visualization like this
     <visualization>
         ...
     </visualization>
