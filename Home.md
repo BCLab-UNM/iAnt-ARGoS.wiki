@@ -16,7 +16,7 @@ TODO:
     * put this in run experiments: to change number of bots change quantity: <entity quantity="20" max_trials="200">
     * To turn off sim: COMMENT out viz in .xml .argos file
 
-3. developing a schematic guide to the iAnt class structure
+3. develop a schematic guide to the iAnt class structure
 4. [installation guide](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos), currently in the README.md of this repo
 5. script tutorial for running argos
 6. add guide for downloading ARGoS examples
