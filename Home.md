@@ -2,7 +2,7 @@
 
 This wiki is intended to serve as a comprehensive user manual for the iAnt-ARGoS plugin.
 
-* [quick start and installation guide](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos)
+* [Quick Start And Installation Guide](https://github.com/BCLab-UNM/iAnt-ARGoS#iant-argos)
 * [iAnt-ARGoS Frequently Asked Questions](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki#frequently-asked-questions)
 * [iAnt-ARGoS Code and Wiki TODO List](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki#iant-argos-and-wiki-todo-list)
 
