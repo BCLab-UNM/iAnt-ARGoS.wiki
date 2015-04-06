@@ -1,4 +1,4 @@
-## How To Run Experiments with iAnt-ARGoS
+## Running ARGoS
 
 ARGoS is run via the Terminal using the following command:
 
@@ -9,13 +9,13 @@ ARGoS is run via the Terminal using the following command:
 | argos3  | The ARGoS simulator command. Currently on version 3. Assuming a correct installation of ARGoS, you should be able to run this command from anywhere on your system. Ideally, you would be running the simulator from within the iAnt-ARGoS folder downloaded from this repo. |
 | -c FILE | REQUIRED to run a simulation, this command supplies ARGoS with an XML configuration file. |
 
-### Additional Command Line Help
+## Additional Command Line Help
 
 You can view additional ARGoS help information at any time by running the following command:
 
     $ argos3 -h
 
-### Important Notes About File Output
+## Important Notes About File Output
 
 ARGoS provides methods for data output to files. However, the primary way to collect data with this plugin is to set a data output flag in the XML configuration file.
 
