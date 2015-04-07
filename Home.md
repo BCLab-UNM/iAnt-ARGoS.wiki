@@ -24,7 +24,7 @@ Below are helpful links to important information and guides that will help you g
 [power law]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#loop_functions-powerlaw_distribution_2
 [output file]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B1%5D-Running-Experiments#important-notes-about-file-output
 [visualization]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#visualization
-[edit the code]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/Customize-Log-File-Output
+[edit the code]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%7B1.1%7D-Customize-Log-File-Output
 
 |   |   |
 |:--|:--|
