@@ -24,6 +24,7 @@ Below are helpful links to important information and guides that will help you g
 [power law]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#loop_functions-powerlaw_distribution_2
 [output file]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B1%5D-Running-Experiments#important-notes-about-file-output
 [visualization]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%5B2%5D-XML-Configuration-File#visualization
+[edit the code]: https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/Customize-Log-File-Output
 
 |   |   |
 |:--|:--|
@@ -31,6 +32,7 @@ Below are helpful links to important information and guides that will help you g
 | How do I change the number of robots? | The [number of robots] in the simulation are adjusted via the XML configuration file. |
 | How are food tags placed within the environment? | Currently three distribution schemes are available: [random], [clustered], and [power law]. |
 | How do I generate an output file? | There is a flag in the ARGoS XML file that will produce an [output file] after an experiment or when ARGoS is stopped/reset. |
+| How do I customize the output file? | You can [edit the code] found in the iAnt_loop_functions class. |
 | How do I remove the GUI and visualization? | The GUI can be disabled by commenting out the [visualization] section of the XML file. |
 
 ## iAnt-ARGoS and Wiki TODO List
