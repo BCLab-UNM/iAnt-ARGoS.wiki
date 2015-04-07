@@ -25,7 +25,7 @@ You can view additional ARGoS help information at any time by running the follow
 
 ## Important Notes About File Output
 
-ARGoS provides methods for data output to files. However, the primary way to collect data with this plugin is to set a data output flag in the XML configuration file.
+ARGoS provides methods for data output to files. However, the primary way to collect data with this plugin is to set a data output flag in the XML configuration file. You can [edit file output](https://github.com/BCLab-UNM/iAnt-ARGoS/wiki/%7B1.1%7D-Customize-Log-File-Output) by making changes to the **iAnt_loop_functions** class and recompiling the plugin.
 
 To enable data file output, you must change the following flag in the ARGoS XML file:
 
