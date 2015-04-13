@@ -148,10 +148,10 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 
 | Variable | Value Range | Description |
 |:---------|:------------|:------------|
-| pheromoneRate | never_[0.0,20.0]_always | probability of laying a pheromone |
+| pheromoneRate | always_[0.0,20.0]_never | probability of laying a pheromone |
 | pheromoneDecayRate | slow_[0.0,1.0]_fast | exponential decay rate |
 | travelGiveupProbability | low_[0.0,1.0]_high | probability of giving up on traveling; that is, the probability of switching to searching and giving up on travel |
-| siteFidelityRate | never_[0.0,20.0]_always | probability of using site fidelity |
+| siteFidelityRate | always_[0.0,20.0]_never | probability of using site fidelity |
 | informedSearchDecay | slow_[0.0,1.0]_fast | exponential decay rate |
 | searchRadius | double | radius where iAnt checks for nearby food after picking up food |
 | searchStepSize | double | distance (in meters) traveled per step during search before turning |
