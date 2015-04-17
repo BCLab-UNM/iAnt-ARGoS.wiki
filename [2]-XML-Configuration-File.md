@@ -135,7 +135,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
                       travelGiveupProbability="0.999999"
                       siteFidelityRate="10"
                       informedSearchDecay="0.001"
-                      searchRadius="1.0"
+                      searchRadius="0.23"
                       searchStepSize="0.08"
                       distanceTolerance="0.1"
                       searchGiveupProbability="0.000001"
@@ -153,7 +153,7 @@ ARGoS accepts a user defined XML file as input in order to set up variables for 
 | travelGiveupProbability | low_[0.0,1.0]_high | probability of giving up on traveling; that is, the probability of switching to searching and giving up on travel |
 | siteFidelityRate | always_[0.0,20.0]_never | probability of using site fidelity |
 | informedSearchDecay | slow_[0.0,1.0]_fast | exponential decay rate |
-| searchRadius | double | radius where iAnt checks for nearby food after picking up food |
+| searchRadius | double | radius in meters where the iAnt checks for nearby food after picking up food, the default is 0.23, changing this value WILL CHANGE the behavior caused by pheromoneRate and siteFidelityRate (i.e., leave it as its default value at first) |
 | searchStepSize | double | distance (in meters) traveled per step during search before turning |
 | distanceTolerance | double | distance (in meters) before the robot detects collisions |
 | searchGiveupProbability | low_[0.0,1.0]_high | probability of giving up on searching; that is, the probability of returning to the nest and giving up on search |
