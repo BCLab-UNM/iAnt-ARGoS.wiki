@@ -1,13 +1,22 @@
 # UNDER CONSTRUCTION FOR FALL 2015
 
-Thursdays, 2pm - ???, ARGoS Help Sessions
+Ongoing: Thursdays, 2pm - 4pm, ARGoS Help Sessions
 
-TODO List and Action Items:
+## DUE DATES:
+
+* Aug 26: Initial revisions and cleaning of Code and Repository
+    * get in touch with Lukey, Safee, et al, and go over needed revisions
+* Sep 02: complete revisions
+* Sep 04: primary updates to wiki / documentation
+* Sep 10: 2pm - 4pm, ARGoS Help Session
+
+## TODO List and Action Items:
 
 prepare repository for use by evolutionary robotics class by:
 * merge all applicable code from branches into the master repository
 * correct known bug fixes
 * optimization of code, data structures, etc.
+    * research: why is ARGoS performing different from other simulations/robots
 * update wiki and supporting documentation for the newest version of ARGoS
 
 also:
