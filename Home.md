@@ -1,13 +1,20 @@
 # UNDER CONSTRUCTION FOR FALL 2015
 
 TODO List and Action Items:
-* prepare repository for use by evolutionary robotics class
-** merge all applicable code from branches into the master repository
-** update wiki and supporting documentation for the newest version of ARGoS
+
+prepare repository for use by evolutionary robotics class by:
+* merge all applicable code from branches into the master repository
+* correct known bug fixes
+* optimization of code, data structures, etc.
+* update wiki and supporting documentation for the newest version of ARGoS
+
+also:
 * video tutorials for using ARGoS and writing code with it
 * use full iAnt code for swarmathon? or use modified competition specific version?
-* ???
-* profit
+
+integrating GA component into ARGoS:
+* standardize ARGoS output to be easy to use with GA
+* add standard GA code as supplemental component and repo
 
 # Welcome to the iAnt-ARGoS wiki!
 
