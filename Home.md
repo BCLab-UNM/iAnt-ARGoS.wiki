@@ -2,8 +2,8 @@
 
 TODO List and Action Items:
 * prepare repository for use by evolutionary robotics class
-* merge all applicable code from branches into the master repository
-* update wiki and supporting documentation for the newest version of ARGoS
+** merge all applicable code from branches into the master repository
+** update wiki and supporting documentation for the newest version of ARGoS
 * video tutorials for using ARGoS and writing code with it
 * use full iAnt code for swarmathon? or use modified competition specific version?
 * ???
