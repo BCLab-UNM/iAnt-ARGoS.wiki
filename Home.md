@@ -1,5 +1,7 @@
 # UNDER CONSTRUCTION FOR FALL 2015
 
+Thursdays, 2pm - ???, ARGoS Help Sessions
+
 TODO List and Action Items:
 
 prepare repository for use by evolutionary robotics class by:
