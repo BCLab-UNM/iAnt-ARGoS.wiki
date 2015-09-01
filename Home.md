@@ -15,11 +15,11 @@ Ongoing: Thursdays, 2pm - 4pm, ARGoS Help Sessions
 prepare repository for use by evolutionary robotics class by:
 * merge all applicable code from branches into the master repository
 * correct known bug fixes
-* optimization of code, data structures, etc.
-    * research: why is ARGoS performing different from other simulations/robots
 * update wiki and supporting documentation for the newest version of ARGoS
 
 also:
+* optimization of code, data structures, etc.
+    * research: why is ARGoS performing different from other simulations/robots
 * video tutorials for using ARGoS and writing code with it
 * use full iAnt code for swarmathon? or use modified competition specific version?
 
