@@ -22,6 +22,7 @@ also:
     * research: why is ARGoS performing different from other simulations/robots
 * video tutorials for using ARGoS and writing code with it
 * use full iAnt code for swarmathon? or use modified competition specific version?
+* ... integrate python?!
 
 integrating GA component into ARGoS:
 * standardize ARGoS output to be easy to use with GA
